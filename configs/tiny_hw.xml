@@ -198,6 +198,7 @@ We are able to have most of our routing static so do that
     <path name="off">
         <ctl name="AIF2DAC2L Mixer AIF1.1 Switch" val="0"/>
         <ctl name="AIF2DAC2R Mixer AIF1.1 Switch" val="0"/>
+        <ctl name="Speaker Mixer Volume" val="3"/>
     </path>
 </device>
 <device name="analogue-dock">
