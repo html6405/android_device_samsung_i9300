@@ -29,3 +29,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 		PRIVATE_BUILD_DESC="m0xx-user 4.3 JSS15J I9300XXUGMJ9 release-keys"
 
 BUILD_FINGERPRINT := samsung/m0xx/m0:4.3/JSS15J/I9300XXUGMJ9:user/release-keys
+
+# This product ships the restricted legacy and SigningInfo microG responses.
+PRODUCT_SYSTEM_PROPERTIES += ro.exynos4.microg.signinginfo=1
