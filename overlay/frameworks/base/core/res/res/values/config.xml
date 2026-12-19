@@ -433,4 +433,8 @@
          format is UMTS|LTE|...
     -->
     <string translatable="false" name="config_radio_access_family">GPRS|EDGE|WCDMA</string>
+    <!-- Translate the legacy Midas desk dock into the analog media dock. -->
+    <string name="config_legacyDockStatePath" translatable="false">/sys/devices/virtual/switch/dock/state</string>
+    <integer name="config_legacyDockDeskState">3</integer>
+    <bool name="config_enableAnalogDockCallRoute">true</bool>
 </resources>
