@@ -1,0 +1,2 @@
+type sysfs_i9300_dt2w, fs_type, sysfs_type;
+allow hal_power_default sysfs_i9300_dt2w:file rw_file_perms;

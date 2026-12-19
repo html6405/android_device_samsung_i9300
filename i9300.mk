@@ -116,3 +116,11 @@ $(call inherit-product-if-exists, vendor/samsung/i9300/i9300-vendor.mk)
 
 # Vendor properties
 -include $(LOCAL_PATH)/vendor_prop.mk
+
+# I9300 Melfas double-tap-to-wake.
+PRODUCT_PACKAGES += power.i9300dt2w
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.power=i9300dt2w
+DEVICE_PACKAGE_OVERLAYS += device/samsung/i9300/overlay-dt2w
+PRODUCT_COPY_FILES += \
+    device/samsung/i9300/configs/i9300-dt2w.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/i9300-dt2w.rc \
+    device/samsung/i9300/configs/sec_touchscreen.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/sec_touchscreen.kl

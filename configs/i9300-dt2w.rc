@@ -1,0 +1,3 @@
+on post-fs-data
+    chown system system /sys/class/sec/tsp/dt2w_enable
+    chown system system /sys/class/sec/tsp/dt2w_timeout

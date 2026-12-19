@@ -54,6 +54,8 @@ RECOVERY_FSTAB_VERSION := 2
 # PowerHAL
 TARGET_POWERHAL_VARIANT := pegasusq
 
+BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/i9300/selinux/dt2w/vendor
+
 # assert
 TARGET_OTA_ASSERT_DEVICE := m0,i9300,GT-I9300
 
