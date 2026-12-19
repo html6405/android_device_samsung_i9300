@@ -73,3 +73,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # GPS
 PRODUCT_PROPERTY_OVERRIDES += \
 	ro.ril.def.agps.mode=1
+
+# Use CVSD for Bluetooth call audio on the Midas PCM link.
+PRODUCT_VENDOR_PROPERTIES += bluetooth.hfp.wbs.supported=false

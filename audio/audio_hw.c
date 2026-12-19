@@ -362,6 +362,14 @@ static int start_call(struct m0_audio_device *adev)
     bt_on = adev->out_device & AUDIO_DEVICE_OUT_ALL_SCO;
 
     if (bt_on) {
+       struct mixer_ctl *ctl = mixer_get_ctl_by_name(adev->mixer, "AIF2 Mode");
+
+       /* Midas uses modem-supplied clocks on the AIF2 link. */
+       if (!ctl || mixer_ctl_set_value(ctl, 0, 0) != 0) {
+           ALOGE("Cannot select AIF2 Slave mode for Bluetooth call");
+           return -EINVAL;
+       }
+
        /* use amr-nb for bluetooth */
        pcm_config_vx.rate = adev->bluetooth_wb ? VX_WB_SAMPLING_RATE : VX_NB_SAMPLING_RATE;
     } else {
