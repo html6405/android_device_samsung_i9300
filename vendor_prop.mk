@@ -68,7 +68,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Low RAM mode
 PRODUCT_PROPERTY_OVERRIDES += \
-	ro.config.low_ram=true
+	ro.config.low_ram=false
 
 # GPS
 PRODUCT_PROPERTY_OVERRIDES += \
