@@ -1,0 +1,1 @@
+allow glgps gps_data_file:dir search;

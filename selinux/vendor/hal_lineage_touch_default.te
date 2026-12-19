@@ -1,0 +1,5 @@
+type sysfs_i9300_keypad_enable, fs_type, sysfs_type;
+
+allow hal_lineage_touch_default sysfs_sec_touchkey:dir search;
+allow hal_lineage_touch_default sysfs_i9300_keypad_enable:file rw_file_perms;
+allow vendor_init sysfs_i9300_keypad_enable:file { getattr setattr };
