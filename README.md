@@ -12,8 +12,11 @@ Use a recovery built for the GT-I9300 and verify the ROM filename and checksum a
 
 The regular LOS21 ZIP fits the stock 1.5 GiB SYSTEM partition. Repartitioning is optional if you need extra SYSTEM space for add-ons. The built-in Updater checks the existing html6405 OTA server. Its changelog and issue links point to this repository.
 
+## microSD storage
+
+Android erases the selected microSD card when switching between portable and internal storage. Back up the card first. On a GT-I9300 test device, Android formatted a card as internal storage and mounted the same encrypted volume read-write after a reboot.
+
 ## Known limitations
 
 - Wi-Fi can take longer to connect or show intermittent SDIO timeouts. Include the build number, reproduction steps and a bug report when reporting this.
-- Adopted microSD storage requires a reliable card. Android erases the card when configuring it as internal storage.
 - The regular 1.5 GiB OTA has no verified microG add-on retention path. The original Play Store can put this 1 GB device under heavy memory pressure.
